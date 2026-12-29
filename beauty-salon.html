@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELORA | Beauty & Wellness Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#faf7f2;--dark:#26221f;--gold:#b18b62;--muted:#82776d}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark)}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+.announcement{text-align:center;background:var(--dark);color:white;padding:10px;font-size:10px;letter-spacing:2px}
+header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:var(--cream);position:sticky;top:0;z-index:10;border-bottom:1px solid #eee6dc}
+.logo{font-family:'Playfair Display',serif;font-size:29px;letter-spacing:5px}
+nav{display:flex;gap:28px;font-size:11px;letter-spacing:1px}
+nav a:hover{color:var(--gold)}
+.book{background:var(--dark);color:white;padding:14px 22px;font-size:10px;letter-spacing:1px;border:0}
+.hero{min-height:610px;display:grid;grid-template-columns:1fr 1fr;background:#eee6dc}
+.hero-text{display:flex;flex-direction:column;justify-content:center;padding:10% 13%}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:10px;margin-bottom:22px}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:400}
+h1{font-size:clamp(48px,6vw,76px);line-height:1.1;margin-bottom:20px}
+.hero p{font-size:13px;line-height:2;color:#71675e;max-width:400px}
+.hero-image{background:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=85') center/cover;min-height:500px}
+.section{padding:90px 7%}
+.heading{text-align:center;margin-bottom:45px}
+.heading h2{font-size:43px;margin:10px 0}
+.heading p{font-size:13px;color:var(--muted);line-height:1.8}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service{background:white;padding:35px 28px;border:1px solid #eee8df;transition:.3s}
+.service:hover{transform:translateY(-7px);box-shadow:0 12px 35px #33281b12}
+.service .number{color:var(--gold);font-size:12px;letter-spacing:2px}
+.service h3{font-size:25px;margin:18px 0 12px}
+.service p{font-size:12px;color:var(--muted);line-height:1.9;min-height:48px}
+.service .price{color:var(--gold);font-size:14px;margin-top:20px;font-weight:600}
+.about{display:grid;grid-template-columns:1fr 1fr;background:#eee6dc;align-items:center}
+.about img{width:100%;height:480px;object-fit:cover}
+.about-text{padding:12%}
+.about-text h2{font-size:43px;line-height:1.2;margin-bottom:20px}
+.about-text p{font-size:13px;color:#71675e;line-height:2}
+.specialists{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.person img{width:100%;height:340px;object-fit:cover}
+.person h3{font-size:23px;margin-top:15px}
+.person p{font-size:11px;color:var(--muted);margin-top:7px;letter-spacing:1px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery img{width:100%;height:230px;object-fit:cover}
+.booking{background:#eee6dc}
+.booking-wrap{max-width:750px;margin:auto;background:white;padding:45px}
+.booking-wrap h2{text-align:center;font-size:39px;margin-bottom:10px}
+.booking-wrap>p{text-align:center;color:var(--muted);font-size:12px;margin-bottom:30px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field label{display:block;font-size:11px;margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;padding:13px;border:1px solid #ded6cc;background:#fff;font-size:12px;color:var(--dark)}
+.field textarea{resize:vertical;min-height:85px}
+.field.full{grid-column:1/-1}
+.submit{width:100%;padding:16px;background:var(--dark);color:white;border:0;letter-spacing:2px;font-size:11px;margin-top:20px}
+.submit:hover,.book:hover{background:var(--gold)}
+footer{background:var(--dark);color:white;padding:55px 7% 25px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px;padding-bottom:35px}
+footer h3{font-size:26px;margin-bottom:15px}
+footer p,footer a{font-size:12px;color:#c9c0b6;line-height:2}
+.bottom{border-top:1px solid #514940;padding-top:20px;color:#aaa;font-size:10px}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#267b4b;color:white;padding:15px 20px;border-radius:40px;font-size:12px;z-index:15}
+@media(max-width:750px){
+ header{height:70px;padding:0 5%}
+ .logo{font-size:23px}
+ nav{display:none}
+ .hero{grid-template-columns:1fr}
+ .hero-text{padding:75px 8%}
+ .hero-image{min-height:350px}
+ .section{padding:65px 5%}
+ .services,.specialists{grid-template-columns:1fr}
+ .about{grid-template-columns:1fr}
+ .about img{height:350px}
+ .about-text{padding:65px 8%}
+ .gallery{grid-template-columns:repeat(2,1fr)}
+ .gallery img{height:180px}
+ .booking-wrap{padding:30px 20px}
+ .footer-grid{grid-template-columns:1fr}
+}
+@media(max-width:420px){.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="announcement">A MOMENT FOR YOURSELF · BOOK YOUR BEAUTY EXPERIENCE</div>
+<header>
+<a class="logo" href="#home">VELORA.</a>
+<nav>
+<a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#about">ABOUT</a><a href="#team">OUR TEAM</a><a href="#contact">CONTACT</a>
+</nav>
+<a class="book" href="#booking">BOOK NOW</a>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-text">
+<span class="eyebrow">WELCOME TO VELORA</span>
+<h1>Feel Beautiful.<br>Be Yourself.</h1>
+<p>A little time for yourself can make all the difference. Discover thoughtful beauty treatments and a relaxing experience designed around you.</p>
+<a class="book" style="width:max-content;margin-top:30px" href="#services">DISCOVER OUR SERVICES →</a>
+</div>
+<div class="hero-image"></div>
+</section>
+
+<section class="section" id="services">
+<div class="heading"><span class="eyebrow">WHAT WE OFFER</span><h2>Our Signature Services</h2><p>Thoughtfully selected treatments to help you look and feel your best.</p></div>
+<div class="services">
+<div class="service"><span class="number">01 / SKIN</span><h3>Facial & Skincare</h3><p>Refreshing facial experiences and personalised skincare treatments.</p><div class="price">From ₹999</div></div>
+<div class="service"><span class="number">02 / HAIR</span><h3>Hair Styling</h3><p>Beautiful cuts, styling and care to complement your personality.</p><div class="price">From ₹799</div></div>
+<div class="service"><span class="number">03 / NAILS</span><h3>Nail Art & Care</h3><p>Elegant manicures and creative nail details for every occasion.</p><div class="price">From ₹599</div></div>
+<div class="service"><span class="number">04 / MAKEUP</span><h3>Professional Makeup</h3><p>Special occasion makeup that makes you feel confident and radiant.</p><div class="price">From ₹1,499</div></div>
+<div class="service"><span class="number">05 / BROWS</span><h3>Brow & Lash</h3><p>Carefully shaped brows and beautiful lash treatments.</p><div class="price">From ₹499</div></div>
+<div class="service"><span class="number">06 / SPA</span><h3>Relaxation Therapy</h3><p>Take a break with a calming and refreshing wellness experience.</p><div class="price">From ₹1,199</div></div>
+</div>
+</section>
+
+<section class="about" id="about">
+<img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=85" alt="Beauty studio">
+<div class="about-text"><span class="eyebrow">OUR PHILOSOPHY</span><h2>Beauty Is a Feeling.</h2><p>VELORA is a fictional beauty studio concept created to celebrate self-care, confidence and individuality. Our vision is a welcoming space where every guest gets thoughtful attention and a little time to feel special.</p><a href="#booking" class="book" style="display:inline-block;margin-top:25px">PLAN YOUR VISIT →</a></div>
+</section>
+
+<section class="section" id="team">
+<div class="heading"><span class="eyebrow">THE PEOPLE BEHIND THE CARE</span><h2>Meet Our Specialists</h2><p>A sample team section for this website concept.</p></div>
+<div class="specialists">
+<div class="person"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=700&q=85" alt="Beauty specialist"><h3>Olivia Bennett</h3><p>SKINCARE SPECIALIST</p></div>
+<div class="person"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=85" alt="Hair stylist"><h3>Sophia Miller</h3><p>HAIR STYLIST</p></div>
+<div class="person"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=700&q=85" alt="Makeup artist"><h3>Emma Wilson</h3><p>MAKEUP ARTIST</p></div>
+</div>
+</section>
+
+<section class="section" style="background:#eee6dc">
+<div class="heading"><span class="eyebrow">THE VELORA EXPERIENCE</span><h2>A Glimpse Inside</h2><p>Beauty, calm and attention to every little detail.</p></div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" alt="Salon interior">
+<img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Hair styling">
+<img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80" alt="Nail care">
+<img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=600&q=80" alt="Beauty products">
+</div>
+</section>
+
+<section class="section booking" id="booking">
+<div class="booking-wrap">
+<span class="eyebrow" style="display:block;text-align:center">YOUR TIME, YOUR MOMENT</span>
+<h2>Book an Appointment</h2>
+<p>Choose your preferred service and date. We'll help you plan your visit.</p>
+<form id="bookingForm">
+<div class="form-grid">
+<div class="field"><label>Your Name</label><input id="name" required placeholder="Enter your name"></div>
+<div class="field"><label>Phone Number</label><input id="phone" required type="tel" pattern="[0-9+ ]{8,15}" placeholder="Your phone number"></div>
+<div class="field"><label>Select Service</label><select id="service" required><option value="">Choose a service</option><option>Facial & Skincare</option><option>Hair Styling</option><option>Nail Art & Care</option><option>Professional Makeup</option><option>Brow & Lash</option><option>Relaxation Therapy</option></select></div>
+<div class="field"><label>Preferred Date</label><input id="date" type="date" required></div>
+<div class="field full"><label>Additional Message</label><textarea id="message" placeholder="Any special requests?"></textarea></div>
+</div>
+<button class="submit" type="submit">REQUEST APPOINTMENT →</button>
+</form>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="heading"><span class="eyebrow">WE'D LOVE TO HEAR FROM YOU</span><h2>Come Say Hello.</h2><p>Monday – Saturday · 10:00 AM – 7:00 PM<br>hello@velorastudio.example · Replace with your business details</p><a class="book" style="display:inline-block;margin-top:25px" href="#booking">BOOK YOUR VISIT</a></div>
+</section>
+
+<footer>
+<div class="footer-grid">
+<div><h3>VELORA.</h3><p>A little time for yourself.<br>Beauty, confidence and care.</p></div>
+<div><h3>Explore</h3><p><a href="#services">Services</a><br><a href="#about">Our Story</a><br><a href="#team">Our Team</a></p></div>
+<div><h3>Contact</h3><p>hello@velorastudio.example<br>Instagram · WhatsApp</p></div>
+</div>
+<div class="bottom">© 2026 VELORA BEAUTY STUDIO · FICTIONAL DEMO BY MV WEB STUDIO</div>
+</footer>
+<a class="whatsapp" href="#" onclick="whatsapp();return false">☏ WhatsApp</a>
+
+<script>
+const dateInput=document.getElementById('date');
+const today=new Date();
+dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split('T')[0];
+
+function whatsapp(text){
+ const number='910000000000'; // Replace with the real business WhatsApp number
+ const msg=text||'Hello! I would like to know more about VELORA services.';
+ window.open('https://wa.me/'+number+'?text='+encodeURIComponent(msg),'_blank');
+}
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim();
+ const phone=document.getElementById('phone').value.trim();
+ const service=document.getElementById('service').value;
+ const date=document.getElementById('date').value;
+ const message=document.getElementById('message').value.trim();
+ const details='Hello! I would like to request an appointment.\nName: '+name+'\nPhone: '+phone+'\nService: '+service+'\nDate: '+date+'\nMessage: '+message;
+ whatsapp(details);
+});
+</script>
+</body>
+</html>
