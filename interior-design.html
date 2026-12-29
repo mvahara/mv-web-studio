@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORMA Interiors | Spaces With Meaning</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#24231f;--cream:#f5f2eb;--muted:#77746c;--accent:#a58a68}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark)}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:var(--cream);position:sticky;top:0;z-index:10;border-bottom:1px solid #e6e0d6}
+.logo{font-family:'Playfair Display',serif;font-size:27px;letter-spacing:4px}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:30px;align-items:center}
+nav a{font-size:12px;letter-spacing:1px;text-transform:uppercase}
+nav a:hover{color:var(--accent)}
+.nav-btn{background:var(--dark);color:white;padding:13px 20px}
+.menu-btn{display:none;background:none;border:0;font-size:25px}
+.hero{min-height:680px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:65px 7%;gap:55px}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--accent);text-transform:uppercase;margin-bottom:22px}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:400}
+h1{font-size:clamp(48px,6vw,79px);line-height:1.08;max-width:600px}
+.hero p{color:var(--muted);line-height:1.9;margin:25px 0 32px;max-width:430px;font-size:14px}
+.btn{display:inline-block;padding:16px 27px;background:var(--dark);color:white;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;transition:.3s}
+.btn:hover{background:var(--accent);transform:translateY(-3px)}
+.hero-image{height:540px;position:relative}
+.hero-image img{width:100%;height:100%;object-fit:cover}
+.image-note{position:absolute;bottom:22px;left:-25px;background:white;padding:19px 25px;font-family:'Playfair Display',serif;font-size:17px}
+section{padding:100px 7%}
+.section-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:45px;gap:20px}
+.section-top h2{font-size:clamp(35px,4vw,52px)}
+.section-top p{color:var(--muted);font-size:13px;max-width:330px;line-height:1.8}
+.projects{background:#ebe7de}
+.project-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px}
+.project img{width:100%;height:330px;object-fit:cover;transition:.5s}
+.project:first-child img{height:390px}
+.project{overflow:hidden}
+.project img:hover{transform:scale(1.04)}
+.project h3{font-size:23px;margin-top:18px}
+.project p{font-size:12px;color:var(--muted);margin-top:7px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:55px}
+.service{border-top:1px solid #cfc7b9;padding-top:25px}
+.service .number{color:var(--accent);font-size:12px;letter-spacing:2px}
+.service h3{font-size:27px;margin:20px 0 12px}
+.service p{font-size:13px;color:var(--muted);line-height:1.9}
+.about{background:var(--dark);color:white;display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}
+.about img{width:100%;height:480px;object-fit:cover}
+.about h2{font-size:clamp(38px,5vw,58px);line-height:1.2}
+.about p{color:#c5c0b6;line-height:2;font-size:14px;margin:25px 0}
+.about .btn{background:var(--cream);color:var(--dark)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;margin-top:45px}
+.process{border-top:1px solid #cfc7b9;padding-top:20px}
+.process span{color:var(--accent);font-size:12px}
+.process h3{font-size:22px;margin:18px 0 10px}
+.process p{font-size:12px;color:var(--muted);line-height:1.8}
+.quote{text-align:center;background:#e8e2d7;padding:100px 15%}
+.quote h2{font-size:clamp(28px,4vw,43px);line-height:1.4}
+.quote p{font-size:11px;color:var(--muted);letter-spacing:2px;margin-top:25px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:65px}
+.contact h2{font-size:52px;line-height:1.15}
+.contact p{color:var(--muted);font-size:14px;line-height:1.9;margin-top:20px}
+form{display:grid;gap:15px}
+input,textarea,select{width:100%;padding:16px;background:transparent;border:1px solid #d4cec3;font:13px 'DM Sans';outline:none;color:var(--dark)}
+input:focus,textarea:focus,select:focus{border-color:var(--accent)}
+textarea{height:115px;resize:vertical}
+form button{border:0;cursor:pointer}
+footer{background:var(--dark);color:white;padding:45px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer p{color:#aaa;font-size:12px}
+footer .logo{font-size:22px}
+@media(max-width:800px){
+ header{height:70px;padding:0 5%}
+ .menu-btn{display:block}
+ nav{display:none;position:absolute;top:70px;left:0;width:100%;background:var(--cream);padding:25px;flex-direction:column;gap:22px}
+ nav.open{display:flex}
+ .hero{grid-template-columns:1fr;padding:55px 6%;gap:35px}
+ .hero-image{height:390px;margin-left:15px}
+ .image-note{left:-15px}
+ section{padding:75px 6%}
+ .section-top{display:block}
+ .section-top p{margin-top:15px}
+ .project-grid{grid-template-columns:1fr 1fr}
+ .project:first-child{grid-column:span 2}
+ .project img,.project:first-child img{height:270px}
+ .services-grid{grid-template-columns:1fr}
+ .about{grid-template-columns:1fr;gap:35px}
+ .about img{height:350px}
+ .process-grid{grid-template-columns:1fr 1fr;row-gap:35px}
+ .quote{padding:75px 8%}
+ .contact{grid-template-columns:1fr;gap:35px}
+ footer{flex-direction:column;text-align:center}
+}
+@media(max-width:480px){
+ .project-grid{grid-template-columns:1fr}
+ .project:first-child{grid-column:auto}
+ .project img,.project:first-child img{height:300px}
+ .process-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a href="#" class="logo">FORMA<span>.</span></a>
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+<nav id="nav">
+<a href="#home" onclick="closeMenu()">Home</a>
+<a href="#projects" onclick="closeMenu()">Projects</a>
+<a href="#services" onclick="closeMenu()">Services</a>
+<a href="#about" onclick="closeMenu()">About</a>
+<a href="#contact" class="nav-btn" onclick="closeMenu()">Let's Talk</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div>
+<div class="eyebrow">Interior Design Studio</div>
+<h1>Spaces that tell your story.</h1>
+<p>We create thoughtful, timeless interiors that bring beauty, comfort and personality into everyday living.</p>
+<a href="#projects" class="btn">Explore Our Work ↗</a>
+</div>
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85" alt="Elegant modern living room">
+<div class="image-note">Designed for living.</div>
+</div>
+</div>
+
+<section class="projects" id="projects">
+<div class="section-top">
+<div><div class="eyebrow">Selected Work</div><h2>Spaces we've shaped.</h2></div>
+<p>A collection of interiors designed around the people who call them home.</p>
+</div>
+<div class="project-grid">
+<div class="project">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Contemporary residential interior">
+<h3>The Modern Residence</h3><p>Residential · Contemporary</p>
+</div>
+<div class="project">
+<img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=800&q=85" alt="Minimal living room">
+<h3>Quiet Luxury</h3><p>Apartment · Minimal</p>
+</div>
+<div class="project">
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85" alt="Warm interior design">
+<h3>Natural Harmony</h3><p>Villa · Organic Modern</p>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="eyebrow">What We Do</div>
+<h2 style="font-size:50px">Design made personal.</h2>
+<div class="services-grid">
+<div class="service"><span class="number">01 / RESIDENTIAL</span><h3>Home Interiors</h3><p>Beautiful, functional homes designed around your lifestyle, taste and everyday needs.</p></div>
+<div class="service"><span class="number">02 / COMMERCIAL</span><h3>Workspaces</h3><p>Modern offices and commercial environments that inspire creativity and connection.</p></div>
+<div class="service"><span class="number">03 / CONSULTATION</span><h3>Design Advice</h3><p>Expert guidance on layouts, materials, colours, furniture and finishing touches.</p></div>
+</div>
+</section>
+
+<section class="about" id="about">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Warm and elegant interior">
+<div>
+<div class="eyebrow">Our Philosophy</div>
+<h2>Good design feels like home.</h2>
+<p>At FORMA Interiors, we believe great spaces are more than beautiful pictures. They should feel comfortable, work effortlessly and reflect the people living in them.</p>
+<p>Our approach combines thoughtful planning, timeless materials and attention to every detail.</p>
+<a href="#contact" class="btn">Work With Us ↗</a>
+</div>
+</section>
+
+<section>
+<div class="eyebrow">Our Approach</div>
+<h2 style="font-size:50px">From idea to reality.</h2>
+<div class="process-grid">
+<div class="process"><span>STEP 01</span><h3>Discover</h3><p>We understand your needs, lifestyle, ideas and project goals.</p></div>
+<div class="process"><span>STEP 02</span><h3>Concept</h3><p>We develop layouts, moodboards and a design direction.</p></div>
+<div class="process"><span>STEP 03</span><h3>Create</h3><p>We coordinate details, materials and the design execution.</p></div>
+<div class="process"><span>STEP 04</span><h3>Complete</h3><p>Your space comes together, ready for a new chapter.</p></div>
+</div>
+</section>
+
+<div class="quote">
+<div class="eyebrow">The FORMA Feeling</div>
+<h2>“The details are not the details. They make the design.”</h2>
+<p>OUR DESIGN PHILOSOPHY</p>
+</div>
+
+<section class="contact" id="contact">
+<div>
+<div class="eyebrow">Start a Conversation</div>
+<h2>Let's create something beautiful.</h2>
+<p>Have a space in mind? Tell us a little about your project. We'd love to hear your ideas.</p>
+<p><strong>Email:</strong> hello@formainteriors.example</p>
+<p><strong>Studio:</strong> By appointment</p>
+</div>
+<form id="contactForm">
+<input id="name" placeholder="Your Name" required>
+<input id="email" type="email" placeholder="Email Address" required>
+<select id="projectType" required>
+<option value="">Select Project Type</option>
+<option>Home Interior</option>
+<option>Office / Commercial</option>
+<option>Design Consultation</option>
+<option>Other</option>
+</select>
+<textarea id="message" placeholder="Tell us about your project..." required></textarea>
+<button class="btn" type="submit">Send Inquiry ↗</button>
+</form>
+</section>
+</main>
+
+<footer>
+<a href="#" class="logo">FORMA<span>.</span></a>
+<p>Thoughtful spaces. Timeless design.</p>
+<p>© 2026 FORMA Interiors · Demo Website</p>
+</footer>
+
+<script>
+function toggleMenu(){document.getElementById('nav').classList.toggle('open')}
+function closeMenu(){document.getElementById('nav').classList.remove('open')}
+document.getElementById('contactForm').addEventListener('submit',function(e){
+e.preventDefault();
+const name=document.getElementById('name').value.trim();
+const email=document.getElementById('email').value.trim();
+const type=document.getElementById('projectType').value;
+const message=document.getElementById('message').value.trim();
+const text=`Hello FORMA Interiors!%0AName: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email)}%0AProject: ${encodeURIComponent(type)}%0AMessage: ${encodeURIComponent(message)}`;
+alert('This is a portfolio demo. Connect a real business email or WhatsApp number to activate inquiries.');
+});
+</script>
+</body>
+</html>
