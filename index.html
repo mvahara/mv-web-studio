@@ -2,205 +2,259 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MV Web Studio | Digital Experiences</title>
-  <meta name="description" content="MV Web Studio creates beautiful, personalised and modern websites.">
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MV Web Studio creates creative, modern and personalised websites.">
+<title>MV Web Studio | Creative Digital Experiences</title>
 
-    html { scroll-behavior: smooth; }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    body {
-      background: #080b09;
-      color: #f4f7f4;
-      font-family: Arial, sans-serif;
-      overflow-x: hidden;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    header {
-      min-height: 85px;
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #1c2920;
-    }
+body {
+  background: #080b09;
+  color: #f4f7f4;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
 
-    .logo {
-      font-size: 25px;
-      font-weight: 800;
-      letter-spacing: -1px;
-    }
+:root {
+  --green: #00e676;
+  --muted: #a6b0a9;
+  --border: #24342a;
+  --panel: #101713;
+}
 
-    .logo span { color: #00e676; }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #080b09ee;
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-    nav {
-      display: flex;
-      gap: 30px;
-    }
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
 
-    nav a {
-      color: #b7c1ba;
-      text-decoration: none;
-      font-size: 14px;
-      transition: .3s;
-    }
+.logo span {
+  color: var(--green);
+}
 
-    nav a:hover { color: #00e676; }
+nav {
+  display: flex;
+  gap: 27px;
+}
 
-    .hero {
-      min-height: 82vh;
-      padding: 100px 8%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
-    }
+nav a {
+  text-decoration: none;
+  color: #c2ccc5;
+  font-size: 13px;
+  transition: .3s;
+}
 
-    .glow {
-      position: absolute;
-      width: 450px;
-      height: 450px;
-      background: #00e676;
-      opacity: .09;
-      filter: blur(130px);
-      border-radius: 50%;
-      right: 5%;
-      top: 15%;
-      pointer-events: none;
-    }
+nav a:hover {
+  color: var(--green);
+}
 
-    .tag {
-      color: #00e676;
-      letter-spacing: 4px;
-      font-size: 12px;
-      margin-bottom: 28px;
-    }
+.hero {
+  min-height: 90vh;
+  padding: 110px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
 
-    h1 {
-      font-size: clamp(48px, 8vw, 100px);
-      line-height: 1.05;
-      letter-spacing: -5px;
-      max-width: 900px;
-      position: relative;
-    }
+.glow {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  right: 0;
+  top: 15%;
+  background: var(--green);
+  opacity: .09;
+  filter: blur(140px);
+  border-radius: 50%;
+  pointer-events: none;
+}
 
-    h1 span { color: #00e676; }
+.tag {
+  color: var(--green);
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 28px;
+}
 
-    .hero p {
-      color: #a6b0a9;
-      font-size: 17px;
-      line-height: 1.8;
-      max-width: 560px;
-      margin-top: 28px;
-    }
+.hero h1 {
+  font-size: clamp(48px, 8vw, 100px);
+  line-height: 1.05;
+  letter-spacing: -5px;
+  max-width: 950px;
+}
 
-    .actions {
-      display: flex;
-      gap: 15px;
-      margin-top: 38px;
-      flex-wrap: wrap;
-    }
+.green {
+  color: var(--green);
+}
 
-    .btn {
-      padding: 15px 25px;
-      border-radius: 5px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 14px;
-      transition: .3s;
-    }
+.hero-description {
+  color: var(--muted);
+  max-width: 570px;
+  line-height: 1.9;
+  margin-top: 28px;
+  font-size: 16px;
+}
 
-    .primary {
-      background: #00e676;
-      color: #07110a;
-    }
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
 
-    .primary:hover {
-      background: #72ffa9;
-      transform: translateY(-3px);
-    }
+.btn {
+  display: inline-block;
+  padding: 15px 24px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  transition: .3s;
+}
 
-    .secondary {
-      color: white;
-      border: 1px solid #344239;
-    }
+.primary {
+  background: var(--green);
+  color: #061009;
+}
 
-    .secondary:hover { border-color: #00e676; }
+.primary:hover {
+  background: #8dffbd;
+  transform: translateY(-4px);
+}
 
-    .stats {
-      display: flex;
-      gap: 70px;
-      margin-top: 90px;
-      flex-wrap: wrap;
-    }
+.secondary {
+  border: 1px solid #46554a;
+  color: white;
+}
 
-    .stats h2 {
-      color: #00e676;
-      font-size: 30px;
-    }
+.secondary:hover {
+  border-color: var(--green);
+}
 
-    .stats p {
-      margin-top: 8px;
-      font-size: 12px;
-    }
+.stats {
+  display: flex;
+  gap: 65px;
+  margin-top: 85px;
+  flex-wrap: wrap;
+}
 
-    section {
-      padding: 90px 8%;
-      border-top: 1px solid #1c2920;
-    }
+.stats h2 {
+  color: var(--green);
+  font-size: 30px;
+}
 
-    .section-label {
-      color: #00e676;
-      letter-spacing: 3px;
-      font-size: 12px;
-      margin-bottom: 20px;
-    }
+.stats p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 8px;
+  letter-spacing: 1px;
+}
 
-    section h2 {
-      font-size: clamp(32px, 5vw, 55px);
-      letter-spacing: -2px;
-      margin-bottom: 20px;
-    }
+section {
+  padding: 100px 8%;
+  border-top: 1px solid #1c2920;
+  scroll-margin-top: 75px;
+}
 
-    .about-text {
-      max-width: 700px;
-      color: #a6b0a9;
-      line-height: 1.8;
-      font-size: 16px;
-    }
+.section-label {
+  color: var(--green);
+  letter-spacing: 3px;
+  font-size: 11px;
+  margin-bottom: 20px;
+}
 
-    .project-links {
-      
+.section-title {
+  font-size: clamp(34px, 5vw, 58px);
+  letter-spacing: -2px;
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.section-description {
+  max-width: 680px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.about-box {
+  background: linear-gradient(145deg, #142219, #0b100d);
+  border: 1px solid var(--border);
+  padding: 35px;
+  border-radius: 12px;
+}
+
+.about-box h3 {
+  color: var(--green);
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.about-box p {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+/* PROJECTS */
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 28px;
-  margin-top: 55px;
+  margin-top: 50px;
 }
 
 .project-card {
-  background: #101713;
-  border: 1px solid #24342a;
-  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 13px;
   overflow: hidden;
-  transition: transform .35s, border-color .35s, box-shadow .35s;
+  transition: .35s;
 }
 
 .project-card:hover {
-  transform: translateY(-9px);
-  border-color: #00e676;
-  box-shadow: 0 18px 45px #00e67615;
+  transform: translateY(-8px);
+  border-color: var(--green);
+  box-shadow: 0 15px 45px #00e67615;
 }
 
 .project-visual {
-  min-height: 310px;
+  min-height: 300px;
   padding: 25px;
   display: flex;
   flex-direction: column;
@@ -209,19 +263,8 @@
   overflow: hidden;
 }
 
-.project-visual::before {
-  content: "";
-  position: absolute;
-  width: 230px;
-  height: 230px;
-  border: 1px solid #ffffff25;
-  border-radius: 50%;
-  right: -70px;
-  top: -70px;
-}
-
 .wedding {
-  background: linear-gradient(135deg, #25171e, #70434e, #171018);
+  background: linear-gradient(135deg, #21151d, #70434e, #171018);
 }
 
 .birthday {
@@ -232,6 +275,17 @@
   font-size: 11px;
   letter-spacing: 3px;
   color: #ffffffa0;
+}
+
+.project-visual::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border: 1px solid #ffffff35;
+  border-radius: 50%;
+  right: -70px;
+  top: -70px;
 }
 
 .visual-content {
@@ -247,15 +301,15 @@
 
 .visual-content h3 {
   font-family: Georgia, serif;
-  font-size: clamp(30px, 4vw, 43px);
-  line-height: 1.15;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.2;
   margin: 15px 0;
 }
 
 .visual-content p {
-  color: #ffffffb0;
   font-size: 11px;
   letter-spacing: 2px;
+  color: #ffffffb0;
 }
 
 .project-info {
@@ -263,19 +317,19 @@
 }
 
 .project-type {
-  color: #00e676;
+  color: var(--green);
   font-size: 10px;
   letter-spacing: 3px;
   margin-bottom: 13px;
 }
 
 .project-info h3 {
-  font-size: 22px;
+  font-size: 21px;
   margin-bottom: 12px;
 }
 
 .project-info p {
-  color: #9eaaa1;
+  color: var(--muted);
   font-size: 14px;
   line-height: 1.8;
 }
@@ -296,121 +350,320 @@
 }
 
 .project-info a {
-  display: inline-block;
-  color: #00e676;
-  text-decoration: none;
+  color: var(--green);
   font-size: 12px;
   font-weight: bold;
+  text-decoration: none;
   letter-spacing: 1px;
-  margin-top: 5px;
 }
 
 .project-info a:hover {
   color: white;
 }
 
-@media(max-width: 750px) {
-  .projects-grid {
+/* SERVICES */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.service-card {
+  position: relative;
+  min-height: 250px;
+  padding: 32px;
+  background: linear-gradient(145deg, #142019, #0b100d);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: .35s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--green);
+  box-shadow: 0 15px 40px #00e67612;
+}
+
+.service-icon {
+  color: var(--green);
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.service-number {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  color: #637168;
+  font-size: 12px;
+}
+
+.service-card h3 {
+  font-size: 21px;
+  margin-bottom: 14px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* PROCESS */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 45px;
+}
+
+.process-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.process-card span {
+  color: var(--green);
+  font-size: 12px;
+}
+
+.process-card h3 {
+  font-size: 17px;
+  margin: 20px 0 12px;
+}
+
+.process-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact-box {
+  background: linear-gradient(130deg, #13241a, #0c110e);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 55px 35px;
+  text-align: center;
+}
+
+.contact-box h2 {
+  font-size: clamp(35px, 5vw, 58px);
+  margin-bottom: 20px;
+}
+
+.contact-box p {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact-box .actions {
+  justify-content: center;
+}
+
+footer {
+  padding: 30px 8%;
+  color: #829087;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+}
+
+/* ANIMATION */
+
+.fade-in {
+  animation: appear 1s ease both;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 650px) {
+  header {
+    padding: 18px 5%;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  nav {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    padding: 85px 6%;
+    min-height: 80vh;
+  }
+
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .stats {
+    gap: 30px;
+  }
+
+  section {
+    padding: 75px 6%;
+  }
+
+  .projects-grid,
+  .services-grid {
     grid-template-columns: 1fr;
   }
 
   .project-visual {
     min-height: 260px;
   }
-}
 
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-top: 30px;
-    }
-
-    .project-links a {
-      color: #00e676;
-      text-decoration: none;
-      border-bottom: 1px solid #00e676;
-      padding-bottom: 5px;
-    }
-
-    footer {
-      padding: 30px 8%;
-      color: #829087;
-      font-size: 13px;
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    @media(max-width: 650px) {
-      header { padding: 20px 5%; }
-      nav { gap: 12px; }
-      nav a { font-size: 11px; }
-      .hero { padding: 80px 6%; }
-      h1 { letter-spacing: -2px; }
-      .stats { gap: 35px; }
-      section { padding: 70px 6%; }
-    }
-    .service-card {
-    /* CSS styling */
+  .process-grid {
+    grid-template-columns: 1fr;
   }
-  </style>
+
+  .contact-box {
+    padding: 40px 20px;
+  }
+}
+</style>
 </head>
+
 <body>
 
 <header>
   <div class="logo">MV<span>.</span> WEB STUDIO</div>
+
   <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
-    <a href="#work">Work</a>
+    <a href="#work">Projects</a>
+    <a href="#services">Services</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main>
-  <div class="hero" id="home">
-    <div class="glow"></div>
-    <div class="tag">INDEPENDENT WEB DESIGN STUDIO</div>
-    <h1>We build<br>digital <span>experiences.</span></h1>
-    <p>
-      Creative websites designed to make your ideas stand out.
-      From personalised celebrations to professional business websites,
-      we turn your vision into reality.
-    </p>
 
-    <div class="actions">
-      <a class="btn primary" href="#work">Explore Our Work ↗</a>
-      <a class="btn secondary" href="#contact">Let's Talk</a>
-    </div>
+<!-- HOME -->
 
-    <div class="stats">
-      <div><h2>02+</h2><p>LIVE PROJECTS</p></div>
-      <div><h2>100%</h2><p>CREATIVE FOCUS</p></div>
-      <div><h2>∞</h2><p>POSSIBILITIES</p></div>
-    </div>
+<div class="hero fade-in" id="home">
+  <div class="glow"></div>
+
+  <div class="tag">INDEPENDENT WEB DESIGN STUDIO</div>
+
+  <h1>
+    We build<br>
+    digital <span class="green">experiences.</span>
+  </h1>
+
+  <p class="hero-description">
+    Creative websites designed to make your ideas stand out.
+    From personalised celebrations to professional business
+    websites, we turn your vision into reality.
+  </p>
+
+  <div class="actions">
+    <a href="#work" class="btn primary">Explore Our Work ↗</a>
+    <a href="#contact" class="btn secondary">Let's Talk</a>
   </div>
 
-  <section id="about">
-    <div class="section-label">01 / ABOUT US</div>
-    <h2>Ideas deserve<br><span style="color:#00e676">great websites.</span></h2>
-    <p class="about-text">
-      MV Web Studio is a creative web development studio focused on
-      building modern, engaging and personalised digital experiences.
-      We combine design, creativity and technology to bring ideas online.
-    </p>
-  </section>
+  <div class="stats">
+    <div>
+      <h2>02+</h2>
+      <p>LIVE PROJECTS</p>
+    </div>
+    <div>
+      <h2>04</h2>
+      <p>CREATIVE SERVICES</p>
+    </div>
+    <div>
+      <h2>∞</h2>
+      <p>POSSIBILITIES</p>
+    </div>
+  </div>
+</div>
 
-    <section id="work">
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="section-label">01 / ABOUT US</div>
+
+  <div class="about-grid">
+    <div>
+      <h2 class="section-title">
+        Ideas deserve<br>
+        <span class="green">great websites.</span>
+      </h2>
+
+      <p class="section-description">
+        MV Web Studio is a creative web development studio
+        focused on building modern, engaging and personalised
+        digital experiences.
+
+        We combine design, creativity and technology to bring
+        ideas online.
+      </p>
+    </div>
+
+    <div class="about-box">
+      <h3>Design. Develop. Deliver.</h3>
+      <p>
+        Our goal is to create websites that are visually
+        attractive, easy to use and meaningful to the people
+        who visit them.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="work">
   <div class="section-label">02 / SELECTED WORK</div>
 
-  <h2>Our creative<br>
-    <span style="color:#00e676">showcase.</span>
+  <h2 class="section-title">
+    Our creative<br>
+    <span class="green">showcase.</span>
   </h2>
 
-  <p class="about-text">
-    Every project has a story. Explore some of our digital experiences,
-    designed with creativity and attention to detail.
+  <p class="section-description">
+    Every project has a story. Explore our digital experiences,
+    created with creativity and attention to detail.
   </p>
 
   <div class="projects-grid">
@@ -418,29 +671,41 @@
     <article class="project-card">
       <div class="project-visual wedding">
         <span class="project-number">PROJECT 01</span>
+
         <div class="visual-content">
           <span>THE WEDDING INVITATION</span>
-          <h3>Dr. Falak<br>& Mohammad Sarik</h3>
+          <h3>Dr. Falak<br>& MohammadSarik</h3>
           <p>31 · 10 · 2026</p>
         </div>
       </div>
 
       <div class="project-info">
         <div class="project-type">WEDDING WEBSITE</div>
+
         <h3>Rukhsati — Digital Invitation</h3>
-        <p>A personalised wedding invitation experience
-        designed to make a special celebration memorable.</p>
+
+        <p>
+          A personalised wedding invitation experience
+          designed to make a special celebration memorable.
+        </p>
+
         <div class="project-tags">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
         </div>
+
         <a href="https://mvahara.github.io/falak-invitation/"
-           target="_blank">VIEW LIVE PROJECT ↗</a>
+           target="_blank" rel="noopener">
+          VIEW LIVE PROJECT ↗
+        </a>
       </div>
     </article>
 
     <article class="project-card">
       <div class="project-visual birthday">
         <span class="project-number">PROJECT 02</span>
+
         <div class="visual-content">
           <span>A SPECIAL CELEBRATION</span>
           <h3>Make a Wish.<br>Feel Special.</h3>
@@ -450,32 +715,43 @@
 
       <div class="project-info">
         <div class="project-type">BIRTHDAY WEBSITE</div>
+
         <h3>Personalised Birthday Experience</h3>
-        <p>A creative digital surprise designed to
-        turn a birthday into a memorable experience.</p>
+
+        <p>
+          A creative digital surprise designed to turn
+          a birthday into a memorable experience.
+        </p>
+
         <div class="project-tags">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
         </div>
+
         <a href="https://mvahara.github.io/birthday/"
-           target="_blank">VIEW LIVE PROJECT ↗</a>
+           target="_blank" rel="noopener">
+          VIEW LIVE PROJECT ↗
+        </a>
       </div>
     </article>
 
   </div>
- </section>
+</section>
 
-  <section id="contact">
-    
+<!-- SERVICES -->
+
 <section id="services">
   <div class="section-label">03 / WHAT WE CREATE</div>
 
-  <h2>Services built<br>
-    <span style="color:#00e676">around your ideas.</span>
+  <h2 class="section-title">
+    Services built<br>
+    <span class="green">around your ideas.</span>
   </h2>
 
-  <p class="about-text">
-    From personal celebrations to professional online identities,
-    we create websites that make an impression.
+  <p class="section-description">
+    From personal celebrations to professional online
+    identities, we create websites that make an impression.
   </p>
 
   <div class="services-grid">
@@ -484,50 +760,115 @@
       <div class="service-icon">✦</div>
       <span class="service-number">01</span>
       <h3>Wedding Websites</h3>
-      <p>Beautiful digital wedding invitations with personalised
-      details, elegant designs and memorable experiences.</p>
-      <span class="service-arrow">↗</span>
+      <p>
+        Beautiful digital wedding invitations with personalised
+        details, elegant designs and memorable experiences.
+      </p>
     </article>
 
     <article class="service-card">
       <div class="service-icon">✧</div>
       <span class="service-number">02</span>
       <h3>Birthday Websites</h3>
-      <p>Creative birthday surprises designed to make someone's
-      special day even more unforgettable.</p>
-      <span class="service-arrow">↗</span>
+      <p>
+        Creative birthday surprises designed to make someone's
+        special day even more unforgettable.
+      </p>
     </article>
 
     <article class="service-card">
       <div class="service-icon">⌘</div>
       <span class="service-number">03</span>
       <h3>Portfolio Websites</h3>
-      <p>Modern personal portfolios that present your skills,
-      projects and professional identity online.</p>
-      <span class="service-arrow">↗</span>
+      <p>
+        Modern personal portfolios that present your skills,
+        projects and professional identity online.
+      </p>
     </article>
 
     <article class="service-card">
       <div class="service-icon">▣</div>
       <span class="service-number">04</span>
       <h3>Business Websites</h3>
-      <p>Professional websites that help businesses build
-      credibility and connect with customers.</p>
-      <span class="service-arrow">↗</span>
+      <p>
+        Professional websites that help businesses build
+        credibility and connect with customers.
+      </p>
     </article>
 
   </div>
 </section>
 
-    <div class="section-label">03 / CONTACT</div>
-    <h2>Have an idea?<br><span style="color:#00e676">Let's create it.</span></h2>
-    <p class="about-text">
-      Have a website idea? Let's discuss how we can bring it to life.
+<!-- PROCESS -->
+
+<section id="process">
+  <div class="section-label">04 / OUR PROCESS</div>
+
+  <h2 class="section-title">
+    From idea to<br>
+    <span class="green">online experience.</span>
+  </h2>
+
+  <p class="section-description">
+    A simple and clear process to turn your website idea
+    into reality.
+  </p>
+
+  <div class="process-grid">
+
+    <article class="process-card">
+      <span>STEP 01</span>
+      <h3>Discover</h3>
+      <p>We understand your idea, requirements and goals.</p>
+    </article>
+
+    <article class="process-card">
+      <span>STEP 02</span>
+      <h3>Design</h3>
+      <p>We create a design that matches your vision.</p>
+    </article>
+
+    <article class="process-card">
+      <span>STEP 03</span>
+      <h3>Develop</h3>
+      <p>We build your website and prepare a preview.</p>
+    </article>
+
+    <article class="process-card">
+      <span>STEP 04</span>
+      <h3>Deliver</h3>
+      <p>After approval, your website goes live.</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="contact-box">
+    <div class="section-label">05 / LET'S CONNECT</div>
+
+    <h2>
+      Have an idea?<br>
+      <span class="green">Let's create it.</span>
+    </h2>
+
+    <p>
+      Have a website idea? Let's discuss how we can
+      bring your vision to life.
     </p>
+
     <div class="actions">
-      <a class="btn primary" href="https://www.instagram.com/" target="_blank">Contact on Instagram ↗</a>
+      <a href="https://github.com/mvahara"
+         target="_blank" rel="noopener"
+         class="btn primary">
+        Visit Our GitHub ↗
+      </a>
     </div>
-  </section>
+  </div>
+</section>
+
 </main>
 
 <footer>
@@ -537,4 +878,3 @@
 
 </body>
 </html>
-
