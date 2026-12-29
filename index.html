@@ -4,111 +4,845 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="MV Web Studio creates modern, creative and professional websites for businesses.">
-<title>MV Web Studio | Creative Digital Experiences</title>
+<meta name="theme-color" content="#080a08">
+<meta name="description" content="MV Web Studio creates modern, premium and responsive websites for businesses, brands and creators.">
+<title>MV Web Studio | Websites That Move Businesses Forward</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#080b09;color:#f4f7f4;font-family:Arial,sans-serif;overflow-x:hidden}
-:root{--green:#00e676;--muted:#a6b0a9;--border:#24342a;--panel:#101713}
-a{text-decoration:none;color:inherit}
-header{position:sticky;top:0;z-index:100;background:#080b09ee;backdrop-filter:blur(15px);border-bottom:1px solid var(--border);padding:22px 8%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:23px;font-weight:800;letter-spacing:-1px}
-.logo span,.green{color:var(--green)}
-nav{display:flex;gap:27px}
-nav a{color:#c2ccc5;font-size:13px;transition:.3s}
-nav a:hover{color:var(--green)}
-.hero{min-height:90vh;padding:110px 8%;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
-.glow{position:absolute;width:450px;height:450px;right:0;top:15%;background:var(--green);opacity:.09;filter:blur(140px);border-radius:50%;pointer-events:none}
-.tag,.section-label{color:var(--green);letter-spacing:3px;font-size:11px;margin-bottom:25px}
-.hero h1{font-size:clamp(48px,8vw,100px);line-height:1.05;letter-spacing:-5px;max-width:950px}
-.hero-description{color:var(--muted);max-width:570px;line-height:1.9;margin-top:28px;font-size:16px}
-.actions{display:flex;gap:15px;margin-top:35px;flex-wrap:wrap}
-.btn{display:inline-block;padding:15px 24px;border-radius:5px;font-weight:bold;font-size:13px;transition:.3s}
-.primary{background:var(--green);color:#061009}
-.primary:hover{background:#8dffbd;transform:translateY(-4px)}
-.secondary{border:1px solid #46554a;color:white}
-.secondary:hover{border-color:var(--green)}
-.stats{display:flex;gap:65px;margin-top:85px;flex-wrap:wrap}
-.stats h2{color:var(--green);font-size:30px}
-.stats p{color:var(--muted);font-size:11px;margin-top:8px;letter-spacing:1px}
-section{padding:100px 8%;border-top:1px solid #1c2920;scroll-margin-top:75px}
-.section-title{font-size:clamp(34px,5vw,58px);letter-spacing:-2px;line-height:1.15;margin-bottom:22px}
-.section-description{max-width:680px;color:var(--muted);font-size:15px;line-height:1.9}
-.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
-.about-box{background:linear-gradient(145deg,#142219,#0b100d);border:1px solid var(--border);padding:35px;border-radius:12px}
-.about-box h3{color:var(--green);font-size:22px;margin-bottom:15px}
-.about-box p{color:var(--muted);line-height:1.9;font-size:14px}
+:root {
+  --bg: #080a08;
+  --surface: #101410;
+  --surface2: #151b15;
+  --green: #b7ff39;
+  --white: #f5f7f2;
+  --muted: #969e94;
+  --border: rgba(255,255,255,.09);
+}
 
-/* PROJECTS */
-.projects-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:50px}
-.project-card{background:var(--panel);border:1px solid var(--border);border-radius:13px;overflow:hidden;transition:.35s}
-.project-card:hover{transform:translateY(-8px);border-color:var(--green);box-shadow:0 15px 45px #00e67615}
-.project-visual{min-height:260px;padding:25px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
-.project-visual:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff35;border-radius:50%;right:-70px;top:-70px}
-.restaurant{background:linear-gradient(135deg,#24140e,#81502b,#17100b)}
-.jewellery{background:linear-gradient(135deg,#242017,#9a7745,#17130d)}
-.beauty{background:linear-gradient(135deg,#271b25,#986c83,#171018)}
-.interior{background:linear-gradient(135deg,#1c2923,#657e6d,#101713)}
-.photography{background:linear-gradient(135deg,#171b29,#52647c,#101018)}
-.project-number{font-size:11px;letter-spacing:3px;color:#ffffffa0}
-.visual-content{position:relative;z-index:1}
-.visual-content span{font-size:10px;letter-spacing:3px;color:#ffffffb0}
-.visual-content h3{font-family:Georgia,serif;font-size:clamp(28px,4vw,42px);line-height:1.2;margin:15px 0}
-.visual-content p{font-size:11px;letter-spacing:2px;color:#ffffffb0}
-.project-info{padding:28px}
-.project-type{color:var(--green);font-size:10px;letter-spacing:3px;margin-bottom:13px}
-.project-info h3{font-size:21px;margin-bottom:12px}
-.project-info p{color:var(--muted);font-size:14px;line-height:1.8}
-.project-tags{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}
-.project-tags span{border:1px solid #344239;padding:7px 11px;border-radius:4px;color:#c0ccc3;font-size:11px}
-.project-info a{color:var(--green);font-size:12px;font-weight:bold;letter-spacing:1px}
-.project-info a:hover{color:white}
-.demo-note{color:#8d9c91;font-size:10px;margin-top:13px;letter-spacing:1px}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+.section {
+  padding: 105px 0;
+}
+
+.section-tag {
+  color: var(--green);
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 17px;
+}
+
+.section-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  max-width: 750px;
+}
+
+.section-description {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 600px;
+  margin-top: 18px;
+}
+
+.green {
+  color: var(--green);
+}
+
+/* NAVIGATION */
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(8,10,8,.88);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #c4c9c1;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--green);
+}
+
+.nav-button {
+  background: var(--green);
+  color: #080a08 !important;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-weight: 800;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 790px;
+  padding: 165px 0 100px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  right: -200px;
+  top: 80px;
+  background: radial-gradient(circle, rgba(145,255,32,.13), transparent 68%);
+  pointer-events: none;
+}
+
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 65px 65px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+}
+
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(183,255,57,.25);
+  background: rgba(183,255,57,.06);
+  color: var(--green);
+  border-radius: 50px;
+  padding: 10px 16px;
+  font-size: 12px;
+  margin-bottom: 32px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  background: var(--green);
+  border-radius: 50%;
+  box-shadow: 0 0 12px var(--green);
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(48px, 8vw, 92px);
+  line-height: .99;
+  letter-spacing: -5px;
+  max-width: 900px;
+}
+
+.hero h1 span {
+  color: var(--green);
+}
+
+.hero-text {
+  color: #a8afa5;
+  line-height: 1.9;
+  font-size: 16px;
+  max-width: 550px;
+  margin: 30px 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 24px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.btn-primary {
+  background: var(--green);
+  color: #080a08;
+}
+
+.btn-primary:hover {
+  background: white;
+  transform: translateY(-4px);
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  color: white;
+}
+
+.btn-outline:hover {
+  border-color: var(--green);
+  color: var(--green);
+  transform: translateY(-4px);
+}
+
+.hero-note {
+  color: #737b70;
+  font-size: 12px;
+  margin-top: 55px;
+}
+
+/* STATS */
+
+.stats {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: #0c0f0c;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+}
+
+.stat {
+  padding: 30px 20px;
+  border-right: 1px solid var(--border);
+}
+
+.stat:last-child {
+  border: none;
+}
+
+.stat h3 {
+  color: var(--green);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 35px;
+}
+
+.stat p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 5px;
+}
 
 /* SERVICES */
-.services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:45px}
-.service-card{position:relative;min-height:220px;padding:32px;background:linear-gradient(145deg,#142019,#0b100d);border:1px solid var(--border);border-radius:12px;transition:.35s}
-.service-card:hover{transform:translateY(-8px);border-color:var(--green)}
-.service-icon{color:var(--green);font-size:30px;margin-bottom:25px}
-.service-number{position:absolute;top:30px;right:30px;color:#637168;font-size:12px}
-.service-card h3{font-size:21px;margin-bottom:14px}
-.service-card p{color:var(--muted);font-size:14px;line-height:1.8}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 18px;
+  margin-top: 55px;
+}
+
+.service-card {
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  transition: .35s;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card:hover {
+  border-color: rgba(183,255,57,.5);
+  transform: translateY(-7px);
+  background: var(--surface2);
+}
+
+.service-number {
+  color: var(--green);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.service-icon {
+  font-size: 30px;
+  margin: 22px 0 15px;
+}
+
+.service-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* PROJECTS */
+
+.projects {
+  background: #0b0e0b;
+}
+
+.project-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 25px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 22px;
+  margin-top: 50px;
+}
+
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: .35s;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(183,255,57,.45);
+}
+
+.project-visual {
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-visual::before,
+.project-visual::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.12);
+}
+
+.project-visual::after {
+  width: 160px;
+  height: 160px;
+}
+
+.visual-restaurant {
+  background: linear-gradient(135deg,#422a16,#9b5d2e);
+}
+
+.visual-jewellery {
+  background: linear-gradient(135deg,#1a1920,#6d586b);
+}
+
+.visual-beauty {
+  background: linear-gradient(135deg,#422c39,#a96c7e);
+}
+
+.visual-interior {
+  background: linear-gradient(135deg,#242c28,#7b8a72);
+}
+
+.visual-photo {
+  background: linear-gradient(135deg,#202c3c,#60758e);
+}
+
+.visual-symbol {
+  font-size: 65px;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,.3));
+}
+
+.project-content {
+  padding: 27px;
+}
+
+.project-type {
+  color: var(--green);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.project-content h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+  margin: 12px 0;
+}
+
+.project-content p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.project-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.demo-label {
+  color: #a6b29d;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.project-link {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.project-link:hover {
+  color: white;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+  margin-top: 45px;
+}
+
+.about-visual {
+  min-height: 400px;
+  background: linear-gradient(145deg,#172018,#0c100c);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-visual::before {
+  content: "";
+  width: 270px;
+  height: 270px;
+  border: 1px solid rgba(183,255,57,.25);
+  border-radius: 50%;
+  position: absolute;
+  box-shadow: 0 0 80px rgba(183,255,57,.08);
+}
+
+.about-logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 95px;
+  font-weight: 800;
+  z-index: 1;
+  letter-spacing: -9px;
+}
+
+.about-logo span {
+  color: var(--green);
+}
+
+.about-copy p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+
+.about-points {
+  display: grid;
+  gap: 14px;
+  margin-top: 25px;
+}
+
+.about-point {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  align-items: center;
+}
+
+.check {
+  color: var(--green);
+  font-weight: 900;
+}
 
 /* PROCESS */
-.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:45px}
-.process-card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:25px}
-.process-card span{color:var(--green);font-size:12px}
-.process-card h3{font-size:17px;margin:20px 0 12px}
-.process-card p{color:var(--muted);font-size:13px;line-height:1.8}
+
+.process {
+  background: #0b0e0b;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+  margin-top: 50px;
+}
+
+.process-card {
+  padding: 25px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.process-card .number {
+  color: var(--green);
+  font-family: 'Space Grotesk',sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.process-card h3 {
+  margin: 20px 0 10px;
+  font-size: 17px;
+}
+
+.process-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* CTA */
+
+.cta-box {
+  background: linear-gradient(120deg,#1b2b13,#101a0c);
+  border: 1px solid rgba(183,255,57,.22);
+  border-radius: 12px;
+  padding: 65px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-box h2 {
+  font-family: 'Space Grotesk',sans-serif;
+  font-size: clamp(35px,5vw,55px);
+  letter-spacing: -2px;
+  max-width: 750px;
+  margin: auto;
+}
+
+.cta-box p {
+  color: #b3bcae;
+  margin: 20px auto 30px;
+  max-width: 520px;
+  line-height: 1.8;
+}
 
 /* CONTACT */
-.contact-box{background:linear-gradient(130deg,#13241a,#0c110e);border:1px solid var(--border);border-radius:15px;padding:55px 35px;text-align:center}
-.contact-box h2{font-size:clamp(35px,5vw,58px);margin-bottom:20px}
-.contact-box p{color:var(--muted);line-height:1.8;max-width:600px;margin:auto}
-.contact-box .actions{justify-content:center}
-footer{padding:30px 8%;color:#829087;font-size:12px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--border)}
-.fade-in{animation:appear 1s ease both}
-@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
 
-@media(max-width:800px){
-.about-grid{grid-template-columns:1fr}
-.process-grid{grid-template-columns:repeat(2,1fr)}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  margin-top: 45px;
 }
-@media(max-width:650px){
-header{padding:18px 5%;flex-direction:column;gap:17px}
-nav{gap:16px;flex-wrap:wrap;justify-content:center}
-nav a{font-size:11px}
-.hero{padding:85px 6%;min-height:80vh}
-.hero h1{letter-spacing:-2px}
-.stats{gap:30px}
-section{padding:75px 6%}
-.projects-grid,.services-grid{grid-template-columns:1fr}
-.project-visual{min-height:240px}
-.process-grid{grid-template-columns:1fr}
-.contact-box{padding:40px 20px}
-footer{flex-direction:column;text-align:center}
+
+.contact-info p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.contact-item {
+  margin-top: 25px;
+}
+
+.contact-item small {
+  display: block;
+  color: var(--green);
+  letter-spacing: 2px;
+  font-size: 10px;
+  margin-bottom: 7px;
+}
+
+.contact-item a {
+  font-size: 14px;
+}
+
+.contact-item a:hover {
+  color: var(--green);
+}
+
+.contact-form {
+  background: var(--surface);
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.contact-form h3 {
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  background: #090c09;
+  border: 1px solid var(--border);
+  color: white;
+  padding: 15px;
+  margin-bottom: 14px;
+  border-radius: 5px;
+  outline: none;
+  font: inherit;
+  font-size: 13px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  border-color: var(--green);
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 35px 0;
+  background: #070907;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-content p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #a5aca2;
+  font-size: 12px;
+}
+
+.footer-links a:hover {
+  color: var(--green);
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media(max-width:800px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    background: #0b0e0b;
+    padding: 25px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero {
+    min-height: 720px;
+  }
+
+  .hero h1 {
+    letter-spacing: -3px;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .project-heading {
+    display: block;
+  }
+}
+
+@media(max-width:550px) {
+  .section {
+    padding: 75px 0;
+  }
+
+  .services-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 22px 5px;
+  }
+
+  .stat:last-child {
+    border-bottom: none;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .project-visual {
+    height: 220px;
+  }
+
+  .cta-box {
+    padding: 45px 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 51px;
+  }
+
+  .about-visual {
+    min-height: 300px;
+  }
 }
 </style>
 </head>
@@ -116,225 +850,430 @@ footer{flex-direction:column;text-align:center}
 <body>
 
 <header>
-<div class="logo">MV<span>.</span> WEB STUDIO</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#work">Projects</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
-</nav>
+  <div class="container navbar">
+    <a href="#home" class="logo">MV<span>.</span>WEB STUDIO</a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-button">Let's Talk ↗</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </div>
 </header>
 
 <main>
 
-<!-- HOME -->
-<div class="hero fade-in" id="home">
-<div class="glow"></div>
-<div class="tag">INDEPENDENT WEB DESIGN STUDIO</div>
-<h1>We build<br>digital <span class="green">experiences.</span></h1>
-<p class="hero-description">
-Creative websites designed to make your ideas stand out.
-We build modern, responsive websites for businesses, brands and individuals.
-</p>
-<div class="actions">
-<a href="#work" class="btn primary">Explore Our Work ↗</a>
-<a href="#contact" class="btn secondary">Let's Talk</a>
-</div>
-<div class="stats">
-<div><h2>05</h2><p>WEBSITE DEMOS</p></div>
-<div><h2>04+</h2><p>WEBSITE SERVICES</p></div>
-<div><h2>∞</h2><p>POSSIBILITIES</p></div>
-</div>
-</div>
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="availability">
+        <span class="dot"></span>
+        CREATIVE WEB DESIGN STUDIO
+      </div>
 
-<!-- ABOUT -->
-<section id="about">
-<div class="section-label">01 / ABOUT US</div>
-<div class="about-grid">
-<div>
-<h2 class="section-title">Ideas deserve<br><span class="green">great websites.</span></h2>
-<p class="section-description">
-MV Web Studio is a creative web development studio focused on building modern, engaging and personalised digital experiences.
-We combine design, creativity and technology to bring ideas online.
-</p>
-</div>
-<div class="about-box">
-<h3>Design. Develop. Deliver.</h3>
-<p>Our goal is to create websites that are visually attractive, easy to use, mobile-friendly and meaningful to the people who visit them.</p>
-</div>
-</div>
+      <h1>
+        WE BUILD<br>
+        WEBSITES THAT<br>
+        <span>MOVE YOU.</span>
+      </h1>
+
+      <p class="hero-text">
+        We turn ideas into powerful digital experiences.
+        Modern design, smooth performance and websites
+        built to help businesses grow online.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Our Work ↗</a>
+        <a href="#contact" class="btn btn-outline">Start a Project</a>
+      </div>
+
+      <p class="hero-note">DESIGN WITH PURPOSE. DEVELOP WITH PASSION.</p>
+    </div>
+  </div>
 </section>
 
-<!-- PROJECTS -->
-<section id="work">
-<div class="section-label">02 / OUR PORTFOLIO</div>
-<h2 class="section-title">Explore our<br><span class="green">website demos.</span></h2>
-<p class="section-description">
-Explore five website concepts created to demonstrate different styles, industries and business website possibilities.
-</p>
-
-<div class="projects-grid">
-
-<article class="project-card">
-<div class="project-visual restaurant">
-<span class="project-number">DEMO PROJECT 01</span>
-<div class="visual-content">
-<span>PREMIUM RESTAURANT</span>
-<h3>Saffron<br>& Stone</h3>
-<p>AN ELEVATED DINING EXPERIENCE</p>
-</div>
-</div>
-<div class="project-info">
-<div class="project-type">RESTAURANT WEBSITE</div>
-<h3>Saffron & Stone</h3>
-<p>A premium restaurant website concept featuring menu sections, food presentation and reservation design.</p>
-<div class="project-tags"><span>Responsive</span><span>Menu</span><span>Restaurant</span></div>
-<a href="restaurant-demo.html">EXPLORE WEBSITE ↗</a>
-<div class="demo-note">CONCEPT WEBSITE · NOT A REAL RESTAURANT</div>
-</div>
-</article>
-
-<article class="project-card">
-<div class="project-visual jewellery">
-<span class="project-number">DEMO PROJECT 02</span>
-<div class="visual-content">
-<span>TIMELESS ELEGANCE</span>
-<h3>AURELLE<br>Jewellery</h3>
-<p>BEAUTY IN EVERY DETAIL</p>
-</div>
-</div>
-<div class="project-info">
-<div class="project-type">JEWELLERY STORE</div>
-<h3>AURELLE Jewellery</h3>
-<p>An elegant online jewellery store concept with product collections, shopping interactions and order enquiries.</p>
-<div class="project-tags"><span>Product Display</span><span>Shopping UI</span><span>Luxury</span></div>
-<a href="jewellery-demo.html">EXPLORE WEBSITE ↗</a>
-<div class="demo-note">CONCEPT WEBSITE · NOT A REAL STORE</div>
-</div>
-</article>
-
-<article class="project-card">
-<div class="project-visual beauty">
-<span class="project-number">DEMO PROJECT 03</span>
-<div class="visual-content">
-<span>BEAUTY & WELLNESS</span>
-<h3>VELORA<br>Beauty Studio</h3>
-<p>YOUR MOMENT OF BEAUTY</p>
-</div>
-</div>
-<div class="project-info">
-<div class="project-type">BEAUTY SALON & SPA</div>
-<h3>VELORA Beauty Studio</h3>
-<p>A stylish salon website concept with beauty services, treatment information and appointment enquiries.</p>
-<div class="project-tags"><span>Salon</span><span>Services</span><span>Appointments</span></div>
-<a href="beauty-salon.html">EXPLORE WEBSITE ↗</a>
-<div class="demo-note">CONCEPT WEBSITE · NOT A REAL SALON</div>
-</div>
-</article>
-
-<article class="project-card">
-<div class="project-visual interior">
-<span class="project-number">DEMO PROJECT 04</span>
-<div class="visual-content">
-<span>INTERIOR DESIGN</span>
-<h3>FORMA<br>Interiors</h3>
-<p>SPACES THAT TELL YOUR STORY</p>
-</div>
-</div>
-<div class="project-info">
-<div class="project-type">INTERIOR DESIGN STUDIO</div>
-<h3>FORMA Interiors</h3>
-<p>A premium interior design website concept showcasing projects, services, design process and enquiries.</p>
-<div class="project-tags"><span>Portfolio</span><span>Interiors</span><span>Modern Design</span></div>
-<a href="interior-design.html">EXPLORE WEBSITE ↗</a>
-<div class="demo-note">CONCEPT WEBSITE · NOT A REAL STUDIO</div>
-</div>
-</article>
-
-<article class="project-card">
-<div class="project-visual photography">
-<span class="project-number">DEMO PROJECT 05</span>
-<div class="visual-content">
-<span>PHOTOGRAPHY & ART</span>
-<h3>LUMIÈRE<br>Studio</h3>
-<p>EVERY FRAME TELLS A STORY</p>
-</div>
-</div>
-<div class="project-info">
-<div class="project-type">PHOTOGRAPHY STUDIO</div>
-<h3>LUMIÈRE Studio</h3>
-<p>A creative photography portfolio concept featuring galleries, photography services and booking enquiries.</p>
-<div class="project-tags"><span>Gallery</span><span>Photography</span><span>Portfolio</span></div>
-<a href="photography-studio.html">EXPLORE WEBSITE ↗</a>
-<div class="demo-note">CONCEPT WEBSITE · NOT A REAL STUDIO</div>
-</div>
-</article>
-
-</div>
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat">
+      <h3>05</h3>
+      <p>CONCEPT WEBSITE DEMOS</p>
+    </div>
+    <div class="stat">
+      <h3>04+</h3>
+      <p>DIGITAL SERVICE CATEGORIES</p>
+    </div>
+    <div class="stat">
+      <h3>100%</h3>
+      <p>FOCUS ON YOUR VISION</p>
+    </div>
+  </div>
 </section>
 
-<!-- SERVICES -->
-<section id="services">
-<div class="section-label">03 / WHAT WE CREATE</div>
-<h2 class="section-title">Services built<br><span class="green">around your ideas.</span></h2>
-<p class="section-description">From personal projects to professional online identities, we create websites that make an impression.</p>
-<div class="services-grid">
-<article class="service-card">
-<div class="service-icon">⌘</div><span class="service-number">01</span>
-<h3>Business Websites</h3>
-<p>Professional websites for restaurants, salons, shops, studios and growing businesses.</p>
-</article>
-<article class="service-card">
-<div class="service-icon">▣</div><span class="service-number">02</span>
-<h3>E-commerce Websites</h3>
-<p>Modern online store designs to present products and help customers explore your collections.</p>
-</article>
-<article class="service-card">
-<div class="service-icon">✧</div><span class="service-number">03</span>
-<h3>Portfolio Websites</h3>
-<p>Creative portfolios to showcase your skills, work, photography and professional identity.</p>
-</article>
-<article class="service-card">
-<div class="service-icon">✦</div><span class="service-number">04</span>
-<h3>Custom Websites</h3>
-<p>Personalised websites for events, invitations, celebrations and unique ideas.</p>
-</article>
-</div>
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-tag">WHAT WE DO / 01</div>
+    <h2 class="section-title">Digital solutions for <span class="green">ambitious brands.</span></h2>
+    <p class="section-description">
+      Every business deserves a strong online presence.
+      We create websites that look professional and make it
+      easier for customers to connect with your brand.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-number">01 / BUSINESS</div>
+        <div class="service-icon">◈</div>
+        <h3>Business Websites</h3>
+        <p>Professional websites that introduce your business, showcase your services and help customers contact you.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-number">02 / E-COMMERCE</div>
+        <div class="service-icon">◇</div>
+        <h3>E-commerce Websites</h3>
+        <p>Beautiful online storefronts to display products, organize collections and create a better shopping experience.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-number">03 / PORTFOLIO</div>
+        <div class="service-icon">▧</div>
+        <h3>Portfolio Websites</h3>
+        <p>Creative online portfolios for photographers, designers, freelancers and professionals.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-number">04 / CUSTOM</div>
+        <div class="service-icon">⌘</div>
+        <h3>Custom Websites</h3>
+        <p>Unique digital experiences designed around your idea, audience and business requirements.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- PROCESS -->
-<section id="process">
-<div class="section-label">04 / OUR PROCESS</div>
-<h2 class="section-title">From idea to<br><span class="green">online experience.</span></h2>
-<p class="section-description">A simple and clear process to turn your website idea into reality.</p>
-<div class="process-grid">
-<article class="process-card"><span>STEP 01</span><h3>Discover</h3><p>We understand your idea, requirements and goals.</p></article>
-<article class="process-card"><span>STEP 02</span><h3>Design</h3><p>We create a design that matches your vision.</p></article>
-<article class="process-card"><span>STEP 03</span><h3>Develop</h3><p>We build your website and prepare a preview.</p></article>
-<article class="process-card"><span>STEP 04</span><h3>Deliver</h3><p>After approval, your website goes live.</p></article>
-</div>
+<section class="section projects" id="projects">
+  <div class="container">
+    <div class="project-heading">
+      <div>
+        <div class="section-tag">SELECTED WORK / 02</div>
+        <h2 class="section-title">Ideas made <span class="green">digital.</span></h2>
+        <p class="section-description">
+          Explore our concept websites. Each project demonstrates
+          a different design direction and business experience.
+        </p>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal">
+        <div class="project-visual visual-restaurant">
+          <div class="visual-symbol">🍽️</div>
+        </div>
+        <div class="project-content">
+          <div class="project-type">01 / RESTAURANT WEBSITE</div>
+          <h3>Saffron & Stone</h3>
+          <p>A premium restaurant website concept with elegant food presentation, menu sections and reservation enquiry.</p>
+          <div class="project-bottom">
+            <span class="demo-label">CONCEPT PROJECT</span>
+            <a href="restaurant-demo.html" class="project-link">View Demo ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-visual visual-jewellery">
+          <div class="visual-symbol">💎</div>
+        </div>
+        <div class="project-content">
+          <div class="project-type">02 / JEWELLERY WEBSITE</div>
+          <h3>AURELLE Jewellery</h3>
+          <p>An elegant jewellery store concept with product showcases and a refined luxury shopping experience.</p>
+          <div class="project-bottom">
+            <span class="demo-label">CONCEPT PROJECT</span>
+            <a href="jewellery-demo.html" class="project-link">View Demo ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-visual visual-beauty">
+          <div class="visual-symbol">✿</div>
+        </div>
+        <div class="project-content">
+          <div class="project-type">03 / BEAUTY & SPA</div>
+          <h3>VELORA Beauty Studio</h3>
+          <p>A sophisticated salon and spa concept featuring treatments, services and appointment enquiries.</p>
+          <div class="project-bottom">
+            <span class="demo-label">CONCEPT PROJECT</span>
+            <a href="beauty-salon.html" class="project-link">View Demo ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-visual visual-interior">
+          <div class="visual-symbol">⌂</div>
+        </div>
+        <div class="project-content">
+          <div class="project-type">04 / INTERIOR DESIGN</div>
+          <h3>FORMA Interiors</h3>
+          <p>A modern interior design studio concept with project galleries and a clean architectural presentation.</p>
+          <div class="project-bottom">
+            <span class="demo-label">CONCEPT PROJECT</span>
+            <a href="interior-design.html" class="project-link">View Demo ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-visual visual-photo">
+          <div class="visual-symbol">◎</div>
+        </div>
+        <div class="project-content">
+          <div class="project-type">05 / PHOTOGRAPHY</div>
+          <h3>LUMIÈRE Studio</h3>
+          <p>A creative photography portfolio concept built around visual storytelling and beautiful galleries.</p>
+          <div class="project-bottom">
+            <span class="demo-label">CONCEPT PROJECT</span>
+            <a href="photography-studio.html" class="project-link">View Demo ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
 </section>
 
-<!-- CONTACT -->
-<section id="contact">
-<div class="contact-box">
-<div class="section-label">05 / LET'S CONNECT</div>
-<h2>Have an idea?<br><span class="green">Let's create it.</span></h2>
-<p>Have a website idea? Let's discuss how we can bring your vision to life.</p>
-<div class="actions">
-<a href="https://www.instagram.com/mvwebstudio/" target="_blank" rel="noopener" class="btn primary">Visit Our Instagram ↗</a>
-<a href="mailto:mvahora2128@gmail.com" class="btn secondary">Send Us an Email ↗</a>
-</div>
-</div>
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-tag">ABOUT THE STUDIO / 03</div>
+
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-logo">MV<span>.</span></div>
+      </div>
+
+      <div class="about-copy reveal">
+        <h2 class="section-title">Not just websites. <span class="green">Digital experiences.</span></h2>
+
+        <p>
+          MV Web Studio is a creative web design studio focused on
+          building modern, responsive and visually engaging websites
+          for businesses, brands and individuals.
+        </p>
+
+        <p>
+          Our approach combines thoughtful design, clean development
+          and attention to the details that make a website memorable.
+        </p>
+
+        <div class="about-points">
+          <div class="about-point"><span class="check">✓</span> Modern and responsive layouts</div>
+          <div class="about-point"><span class="check">✓</span> Design focused on your brand</div>
+          <div class="about-point"><span class="check">✓</span> Clear communication and planning</div>
+          <div class="about-point"><span class="check">✓</span> Websites built around your goals</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section process" id="process">
+  <div class="container">
+    <div class="section-tag">HOW WE WORK / 04</div>
+    <h2 class="section-title">From idea to <span class="green">online.</span></h2>
+    <p class="section-description">
+      A simple and clear process keeps every project moving in the right direction.
+    </p>
+
+    <div class="process-grid">
+      <div class="process-card reveal">
+        <div class="number">01</div>
+        <h3>Discover</h3>
+        <p>We understand your business, goals, audience and website requirements.</p>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="number">02</div>
+        <h3>Design</h3>
+        <p>We plan the structure and create a visual direction for your website.</p>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="number">03</div>
+        <h3>Develop</h3>
+        <p>We build your website and make it work across desktop and mobile screens.</p>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="number">04</div>
+        <h3>Launch</h3>
+        <p>After review and approval, we help prepare your website for launch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="section-tag">YOUR NEXT CHAPTER STARTS HERE</div>
+      <h2>Have an idea? Let's make it <span class="green">happen.</span></h2>
+      <p>
+        Tell us about your business or project.
+        Let's create a website that represents your vision.
+      </p>
+      <a href="#contact" class="btn btn-primary">Start Your Project ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-tag">GET IN TOUCH / 05</div>
+    <h2 class="section-title">Let's build something <span class="green">great.</span></h2>
+    <p class="section-description">
+      Ready to take your business online? Share a few details
+      and start a conversation with MV Web Studio.
+    </p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Let's talk about your project.</h3>
+        <p>
+          Whether you need a business website, online store,
+          portfolio or a custom digital experience, we'd love
+          to hear what you have in mind.
+        </p>
+
+        <div class="contact-item">
+          <small>EMAIL</small>
+          <a href="mailto:mvahora2128@gmail.com">mvahora2128@gmail.com</a>
+        </div>
+
+        <div class="contact-item">
+          <small>INSTAGRAM</small>
+          <a href="https://www.instagram.com/mvwebstdio?jplx=MTM0N2M4dHNmM2l6Ng==" target="_blank" rel="noopener">Follow @mvwebstdio ↗</a>
+        </div>
+
+        <div class="contact-item">
+          <small>STUDIO</small>
+          <span>MV Web Studio · India</span>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Tell us about your project</h3>
+
+        <input type="text" id="name" placeholder="Your name" required>
+        <input type="email" id="email" placeholder="Your email address" required>
+
+        <select id="service" required>
+          <option value="">Select a service</option>
+          <option>Business Website</option>
+          <option>E-commerce Website</option>
+          <option>Portfolio Website</option>
+          <option>Custom Website</option>
+          <option>Other</option>
+        </select>
+
+        <textarea id="message" placeholder="Tell us about your project..." required></textarea>
+
+        <button type="submit" class="btn btn-primary">Send Project Enquiry ↗</button>
+      </form>
+    </div>
+  </div>
 </section>
 
 </main>
 
 <footer>
-<span>© 2026 MV Web Studio. All rights reserved.</span>
-<span>Designed with creativity.</span>
+  <div class="container footer-content">
+    <div>
+      <a href="#home" class="logo">MV<span>.</span>WEB STUDIO</a>
+      <p style="margin-top:10px;">Designing digital experiences that matter.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.instagram.com/mvwebstdio?jplx=MTM0N2M4dHNmM2l6Ng==" target="_blank" rel="noopener">Instagram ↗</a>
+    </div>
+
+    <p>© <span id="year"></span> MV Web Studio.</p>
+  </div>
 </footer>
+
+<script>
+// MOBILE MENU
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+  menuBtn.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuBtn.textContent = "☰";
+  });
+});
+
+// SCROLL ANIMATION
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// CONTACT FORM
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const service = document.getElementById("service").value;
+  const message = document.getElementById("message").value.trim();
+
+  const subject = encodeURIComponent("New Website Enquiry - " + service);
+
+  const body = encodeURIComponent(
+    "Hello MV Web Studio,\n\n" +
+    "Name: " + name + "\n" +
+    "Email: " + email + "\n" +
+    "Service: " + service + "\n\n" +
+    "Project details:\n" + message
+  );
+
+  window.location.href =
+    "mailto:mvahora2128@gmail.com?subject=" + subject + "&body=" + body;
+});
+</script>
 
 </body>
 </html>
