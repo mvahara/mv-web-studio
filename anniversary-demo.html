@@ -1,0 +1,1136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#351b26">
+<title>Our Forever Story | Anniversary Celebration</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --wine:#351b26;
+  --wine2:#512b39;
+  --rose:#bd8b83;
+  --gold:#c6a36b;
+  --cream:#fbf6ef;
+  --text:#44343a;
+  --muted:#9a8588;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  background:var(--cream);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
+}
+
+a { text-decoration:none; color:inherit; }
+
+button,input,select { font:inherit; }
+
+.container {
+  width:min(1120px,90%);
+  margin:auto;
+}
+
+.eyebrow {
+  font-size:11px;
+  letter-spacing:4px;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:600;
+}
+
+.title {
+  font:500 clamp(42px,7vw,72px)/1.05 'Cormorant Garamond',serif;
+  margin:17px 0;
+}
+
+.gold { color:var(--gold); }
+
+.section-text {
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.9;
+  max-width:600px;
+  margin:auto;
+}
+
+.btn {
+  display:inline-block;
+  padding:15px 30px;
+  background:var(--gold);
+  color:#281a1e;
+  border:1px solid var(--gold);
+  font-size:10px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn:hover {
+  background:transparent;
+  color:var(--gold);
+  transform:translateY(-3px);
+}
+
+/* NAVIGATION */
+
+nav {
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:10;
+  height:76px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 7%;
+  border-bottom:1px solid rgba(255,255,255,.18);
+}
+
+.logo {
+  font:600 27px 'Cormorant Garamond',serif;
+  color:var(--gold);
+  letter-spacing:2px;
+}
+
+.nav-links {
+  display:flex;
+  gap:30px;
+}
+
+.nav-links a {
+  color:white;
+  font-size:11px;
+  letter-spacing:1px;
+  transition:.3s;
+}
+
+.nav-links a:hover { color:var(--gold); }
+
+.menu-btn {
+  display:none;
+  background:none;
+  border:0;
+  color:white;
+  font-size:26px;
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height:760px;
+  height:100svh;
+  max-height:950px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  background:
+    linear-gradient(rgba(32,13,23,.48),rgba(32,13,23,.75)),
+    url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85')
+    center/cover no-repeat;
+  color:white;
+}
+
+.hero-content {
+  padding:110px 20px 30px;
+  animation:fadeUp 1.3s ease both;
+}
+
+.hero-small {
+  letter-spacing:5px;
+  font-size:11px;
+  color:#ead2b6;
+  text-transform:uppercase;
+}
+
+.hero h1 {
+  font:500 clamp(65px,12vw,130px)/.9 'Cormorant Garamond',serif;
+  margin:30px 0;
+}
+
+.hero h1 span {
+  display:block;
+  color:#e3c5a3;
+  font-style:italic;
+}
+
+.hero-sub {
+  font:400 23px 'Cormorant Garamond',serif;
+  letter-spacing:3px;
+}
+
+.hero-date {
+  font-size:11px;
+  letter-spacing:3px;
+  margin-top:25px;
+}
+
+.hero-line {
+  height:1px;
+  width:65px;
+  background:var(--gold);
+  margin:25px auto;
+}
+
+.hero-decoration {
+  position:absolute;
+  color:#e7c99f;
+  opacity:.6;
+  font-size:25px;
+  animation:float 5s ease-in-out infinite;
+}
+
+.d1 { top:22%; left:12%; }
+.d2 { right:13%; top:35%; animation-delay:1s; }
+.d3 { bottom:20%; left:20%; animation-delay:2s; }
+
+/* INTRO */
+
+.intro {
+  padding:110px 0;
+  text-align:center;
+  background:var(--cream);
+}
+
+.heart {
+  font-size:42px;
+  color:var(--rose);
+  margin-bottom:20px;
+}
+
+.intro-message {
+  font:400 26px/1.7 'Cormorant Garamond',serif;
+  max-width:750px;
+  margin:25px auto 0;
+  color:#725e62;
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+  padding:100px 0;
+  text-align:center;
+  color:white;
+  background:
+    linear-gradient(rgba(53,27,38,.91),rgba(53,27,38,.94)),
+    url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=80') center/cover;
+}
+
+.countdown {
+  display:flex;
+  justify-content:center;
+  gap:18px;
+  flex-wrap:wrap;
+  margin-top:45px;
+}
+
+.time-box {
+  width:125px;
+  padding:24px 10px;
+  border:1px solid rgba(198,163,107,.5);
+  background:rgba(255,255,255,.04);
+}
+
+.time-box strong {
+  display:block;
+  font:500 48px 'Cormorant Garamond',serif;
+  color:var(--gold);
+}
+
+.time-box span {
+  font-size:10px;
+  letter-spacing:2px;
+  color:#d7c5c8;
+  text-transform:uppercase;
+}
+
+/* STORY */
+
+.story {
+  padding:110px 0;
+  background:#f0e6dc;
+  text-align:center;
+}
+
+.story-list {
+  max-width:760px;
+  margin:55px auto 0;
+  position:relative;
+}
+
+.story-list::before {
+  content:"";
+  position:absolute;
+  left:50%;
+  top:0;
+  bottom:0;
+  width:1px;
+  background:#c6a36b;
+}
+
+.story-item {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  margin-bottom:55px;
+  align-items:center;
+  text-align:left;
+}
+
+.story-item:nth-child(even) .story-content {
+  grid-column:2;
+  grid-row:1;
+}
+
+.story-item:nth-child(even) .story-year {
+  grid-column:1;
+  grid-row:1;
+  text-align:right;
+}
+
+.story-year {
+  font:500 35px 'Cormorant Garamond',serif;
+  color:#a17b53;
+}
+
+.story-content h3 {
+  font:600 28px 'Cormorant Garamond',serif;
+  color:var(--wine);
+  margin-bottom:10px;
+}
+
+.story-content p {
+  font-size:13px;
+  line-height:1.8;
+  color:#817176;
+}
+
+/* COUPLE */
+
+.couple {
+  padding:110px 0;
+  text-align:center;
+  background:var(--cream);
+}
+
+.couple-grid {
+  display:grid;
+  grid-template-columns:1fr 90px 1fr;
+  gap:35px;
+  align-items:center;
+  max-width:850px;
+  margin:50px auto 0;
+}
+
+.couple-person img {
+  width:100%;
+  height:390px;
+  object-fit:cover;
+  border:7px solid white;
+  box-shadow:0 10px 35px rgba(53,27,38,.1);
+}
+
+.couple-person h3 {
+  font:500 34px 'Cormorant Garamond',serif;
+  margin-top:20px;
+  color:var(--wine);
+}
+
+.couple-person p {
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:2px;
+  margin-top:7px;
+}
+
+.couple-heart {
+  font-size:48px;
+  color:var(--rose);
+}
+
+/* GALLERY */
+
+.gallery {
+  padding:110px 0;
+  text-align:center;
+  background:var(--wine);
+  color:white;
+}
+
+.gallery-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+  margin-top:50px;
+}
+
+.gallery-item {
+  height:330px;
+  overflow:hidden;
+  background:#24131b;
+}
+
+.gallery-item img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.7s;
+}
+
+.gallery-item:hover img { transform:scale(1.08); }
+
+/* EVENT */
+
+.event {
+  padding:110px 0;
+  text-align:center;
+  background:#f0e6dc;
+}
+
+.event-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:50px;
+}
+
+.event-card {
+  padding:40px 20px;
+  background:rgba(255,255,255,.6);
+  border:1px solid rgba(198,163,107,.4);
+  transition:.3s;
+}
+
+.event-card:hover {
+  transform:translateY(-6px);
+  border-color:var(--gold);
+}
+
+.event-icon {
+  font-size:35px;
+  margin-bottom:20px;
+}
+
+.event-card h3 {
+  font:500 29px 'Cormorant Garamond',serif;
+  color:var(--wine);
+  margin-bottom:15px;
+}
+
+.event-card p {
+  font-size:13px;
+  color:#8d777c;
+  line-height:1.9;
+}
+
+/* VENUE */
+
+.venue {
+  padding:110px 0;
+  text-align:center;
+  color:white;
+  background:
+    linear-gradient(rgba(35,16,25,.8),rgba(35,16,25,.88)),
+    url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+
+.venue-name {
+  font:500 42px 'Cormorant Garamond',serif;
+  color:#e6c69c;
+  margin:22px 0;
+}
+
+.venue p {
+  color:#e4d6d7;
+  line-height:1.9;
+  font-size:13px;
+  margin-bottom:28px;
+}
+
+/* RSVP */
+
+.rsvp {
+  padding:110px 0;
+  background:var(--cream);
+  text-align:center;
+}
+
+.rsvp-form {
+  max-width:530px;
+  text-align:left;
+  margin:40px auto 0;
+}
+
+.rsvp-form label {
+  display:block;
+  font-size:11px;
+  letter-spacing:1px;
+  color:#77666c;
+  margin:18px 0 8px;
+}
+
+.rsvp-form input,
+.rsvp-form select {
+  width:100%;
+  padding:15px;
+  background:transparent;
+  border:1px solid #d9c8bd;
+  color:var(--text);
+  outline:none;
+}
+
+.rsvp-form input:focus,
+.rsvp-form select:focus {
+  border-color:var(--gold);
+}
+
+.rsvp-form button {
+  margin-top:25px;
+  width:100%;
+}
+
+/* FOOTER */
+
+footer {
+  background:#24131b;
+  color:white;
+  text-align:center;
+  padding:55px 20px 30px;
+}
+
+.footer-logo {
+  font:500 35px 'Cormorant Garamond',serif;
+  color:var(--gold);
+  letter-spacing:3px;
+}
+
+footer p {
+  color:#c3b2b6;
+  font-size:12px;
+  line-height:1.9;
+  margin-top:12px;
+}
+
+.footer-credit {
+  border-top:1px solid rgba(255,255,255,.12);
+  margin-top:35px;
+  padding-top:22px;
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(25px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+@keyframes float {
+  0%,100% { transform:translateY(0); }
+  50% { transform:translateY(-17px); }
+}
+
+/* MOBILE */
+
+@media(max-width:760px) {
+  nav { height:68px; }
+
+  .menu-btn { display:block; }
+
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:68px;
+    left:0;
+    width:100%;
+    padding:25px;
+    background:var(--wine);
+    flex-direction:column;
+    gap:22px;
+  }
+
+  .nav-links.active { display:flex; }
+
+  .hero { min-height:680px; }
+
+  .hero h1 { font-size:clamp(65px,16vw,95px); }
+
+  .story-list::before { left:10px; }
+
+  .story-item,
+  .story-item:nth-child(even) {
+    display:block;
+    padding-left:35px;
+    text-align:left;
+  }
+
+  .story-year,
+  .story-item:nth-child(even) .story-year {
+    text-align:left;
+    margin-bottom:12px;
+  }
+
+  .couple-grid {
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
+  .couple-person img {
+    height:400px;
+    max-width:330px;
+  }
+
+  .couple-heart { font-size:35px; }
+
+  .gallery-grid { grid-template-columns:repeat(2,1fr); }
+
+  .gallery-item { height:250px; }
+
+  .event-grid { grid-template-columns:1fr; }
+
+  .time-box { width:105px; }
+
+  .time-box strong { font-size:40px; }
+}
+
+@media(max-width:430px) {
+  .gallery-grid { grid-template-columns:1fr; }
+  .gallery-item { height:310px; }
+  .countdown { gap:10px; }
+  .time-box { width:43%; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="#home" class="logo">FOREVER.</a>
+
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#home">HOME</a>
+    <a href="#story">OUR STORY</a>
+    <a href="#couple">COUPLE</a>
+    <a href="#gallery">GALLERY</a>
+    <a href="#event">EVENT</a>
+    <a href="#rsvp">RSVP</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+
+  <span class="hero-decoration d1">✧</span>
+  <span class="hero-decoration d2">✦</span>
+  <span class="hero-decoration d3">♡</span>
+
+  <div class="hero-content">
+
+    <p class="hero-small">A BEAUTIFUL JOURNEY OF LOVE</p>
+
+    <h1>Forever <span>& Always</span></h1>
+
+    <p class="hero-sub">Ayaan & Zara</p>
+
+    <div class="hero-line"></div>
+
+    <p class="hero-date">CELEBRATING OUR ANNIVERSARY • 14 FEBRUARY 2027</p>
+
+    <br><br>
+
+    <a href="#event" class="btn">Celebrate With Us</a>
+
+  </div>
+</header>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="container">
+
+    <div class="heart">♡</div>
+
+    <p class="eyebrow">A LOVE THAT GROWS EVERY DAY</p>
+
+    <h2 class="title">Our Story, <span class="gold">Our Forever</span></h2>
+
+    <p class="intro-message">
+      Every love story is beautiful, but ours is our favourite.
+      Through every smile, every challenge and every little moment,
+      we have discovered that the greatest happiness is sharing life together.
+      Today, we celebrate our journey and all the memories still waiting to be made.
+    </p>
+
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown-section">
+
+  <div class="container">
+
+    <p class="eyebrow">THE SPECIAL DAY IS APPROACHING</p>
+
+    <h2 class="title">Counting Down to <span class="gold">Our Day</span></h2>
+
+    <div class="countdown">
+
+      <div class="time-box">
+        <strong id="days">00</strong>
+        <span>Days</span>
+      </div>
+
+      <div class="time-box">
+        <strong id="hours">00</strong>
+        <span>Hours</span>
+      </div>
+
+      <div class="time-box">
+        <strong id="minutes">00</strong>
+        <span>Minutes</span>
+      </div>
+
+      <div class="time-box">
+        <strong id="seconds">00</strong>
+        <span>Seconds</span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="story" id="story">
+
+  <div class="container">
+
+    <p class="eyebrow">EVERY MOMENT HAS A STORY</p>
+
+    <h2 class="title">How It <span class="gold">All Began</span></h2>
+
+    <p class="section-text">
+      From the first hello to all the beautiful memories,
+      here are a few chapters of our journey.
+    </p>
+
+    <div class="story-list">
+
+      <div class="story-item">
+        <div class="story-year">2019</div>
+
+        <div class="story-content">
+          <h3>The First Meeting</h3>
+          <p>
+            A simple meeting turned into a beautiful beginning.
+            Neither of us knew how special that day would become.
+          </p>
+        </div>
+      </div>
+
+      <div class="story-item">
+        <div class="story-year">2020</div>
+
+        <div class="story-content">
+          <h3>A Beautiful Bond</h3>
+          <p>
+            More conversations, more laughter and countless
+            little moments made our connection stronger.
+          </p>
+        </div>
+      </div>
+
+      <div class="story-item">
+        <div class="story-year">2022</div>
+
+        <div class="story-content">
+          <h3>Our Special Day</h3>
+          <p>
+            We celebrated a new chapter together and made
+            a promise to keep choosing each other.
+          </p>
+        </div>
+      </div>
+
+      <div class="story-item">
+        <div class="story-year">2027</div>
+
+        <div class="story-content">
+          <h3>Forever Continues</h3>
+          <p>
+            Another year of memories, happiness and love.
+            Our favourite story is still being written.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COUPLE -->
+<section class="couple" id="couple">
+
+  <div class="container">
+
+    <p class="eyebrow">TWO HEARTS, ONE BEAUTIFUL JOURNEY</p>
+
+    <h2 class="title">Meet The <span class="gold">Couple</span></h2>
+
+    <p class="section-text">
+      Together is our favourite place to be.
+    </p>
+
+    <div class="couple-grid">
+
+      <div class="couple-person">
+
+        <img
+          src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=85"
+          alt="Ayaan portrait">
+
+        <h3>Ayaan</h3>
+        <p>THE ONE WHO MAKES ME SMILE</p>
+
+      </div>
+
+      <div class="couple-heart">♡</div>
+
+      <div class="couple-person">
+
+        <img
+          src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85"
+          alt="Zara portrait">
+
+        <h3>Zara</h3>
+        <p>THE ONE WHO MAKES LIFE BEAUTIFUL</p>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+
+  <div class="container">
+
+    <p class="eyebrow">OUR LITTLE COLLECTION OF HAPPINESS</p>
+
+    <h2 class="title">Beautiful <span class="gold">Memories</span></h2>
+
+    <p class="section-text">
+      Every picture tells a story that words cannot fully express.
+    </p>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img
+          src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85"
+          alt="Couple celebration">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=85"
+          alt="Romantic couple">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=85"
+          alt="Beautiful event">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=800&q=85"
+          alt="Happy memories">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=85"
+          alt="Wedding celebration">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=800&q=85"
+          alt="Romantic memories">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- EVENT DETAILS -->
+<section class="event" id="event">
+
+  <div class="container">
+
+    <p class="eyebrow">PLEASE JOIN OUR CELEBRATION</p>
+
+    <h2 class="title">Anniversary <span class="gold">Celebration</span></h2>
+
+    <p class="section-text">
+      We would love to share this special occasion with our
+      family and friends.
+    </p>
+
+    <div class="event-grid">
+
+      <div class="event-card">
+        <div class="event-icon">📅</div>
+        <h3>The Date</h3>
+        <p>Sunday</p>
+        <p>14 February 2027</p>
+      </div>
+
+      <div class="event-card">
+        <div class="event-icon">🕕</div>
+        <h3>The Time</h3>
+        <p>6:00 PM onwards</p>
+        <p>Evening Celebration</p>
+      </div>
+
+      <div class="event-card">
+        <div class="event-icon">📍</div>
+        <h3>The Venue</h3>
+        <p>Royal Celebration Hall</p>
+        <p>Surat, Gujarat</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- VENUE -->
+<section class="venue">
+
+  <div class="container">
+
+    <p class="eyebrow">WE CAN'T WAIT TO SEE YOU</p>
+
+    <h2 class="title">Meet Us <span class="gold">There</span></h2>
+
+    <div class="venue-name">Royal Celebration Hall</div>
+
+    <p>
+      Surat, Gujarat, India<br>
+      Sunday, 14 February 2027<br>
+      6:00 PM onwards
+    </p>
+
+    <a
+      class="btn"
+      href="https://www.google.com/maps/search/?api=1&query=Royal+Celebration+Hall+Surat"
+      target="_blank"
+      rel="noopener">
+      View Location
+    </a>
+
+  </div>
+</section>
+
+<!-- RSVP -->
+<section class="rsvp" id="rsvp">
+
+  <div class="container">
+
+    <p class="eyebrow">YOUR PRESENCE MEANS THE WORLD</p>
+
+    <h2 class="title">Kindly <span class="gold">Respond</span></h2>
+
+    <p class="section-text">
+      Let us know if you can join us for this beautiful celebration.
+    </p>
+
+    <form class="rsvp-form" id="rsvpForm">
+
+      <label for="name">YOUR NAME</label>
+      <input
+        type="text"
+        id="name"
+        placeholder="Enter your name"
+        required>
+
+      <label for="email">YOUR EMAIL</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="Enter your email address"
+        required>
+
+      <label for="attendance">WILL YOU JOIN US?</label>
+
+      <select id="attendance" required>
+        <option value="">Select your response</option>
+        <option value="Yes, I will attend">Yes, I'll be there!</option>
+        <option value="Sorry, I cannot attend">Sorry, I cannot attend</option>
+      </select>
+
+      <button type="submit" class="btn">Send RSVP</button>
+
+    </form>
+
+    <p style="font-size:11px;color:#9a8588;margin-top:18px;">
+      Demo RSVP: opens your email application. Connect a form service
+      to collect responses online.
+    </p>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="footer-logo">Ayaan & Zara</div>
+
+  <p>
+    One love. One journey. Countless beautiful memories.<br>
+    Thank you for celebrating with us.
+  </p>
+
+  <p style="font:italic 25px 'Cormorant Garamond';color:var(--gold);">
+    Forever Starts Every Day. ♡
+  </p>
+
+  <div class="footer-credit">
+    DESIGNED WITH LOVE BY <span style="color:var(--gold)">MV WEB STUDIO</span>
+    <p>© 2027 MV Web Studio. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+<script>
+
+// MOBILE NAVIGATION
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+  menuBtn.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuBtn.textContent = "☰";
+  });
+});
+
+// ANNIVERSARY COUNTDOWN
+// Update this date for the real anniversary celebration.
+const anniversaryDate =
+  new Date("February 14, 2027 18:00:00").getTime();
+
+function updateCountdown() {
+
+  const now = new Date().getTime();
+  const distance = anniversaryDate - now;
+
+  if (distance <= 0) {
+    ["days","hours","minutes","seconds"].forEach(id => {
+      document.getElementById(id).textContent = "00";
+    });
+    return;
+  }
+
+  const days = Math.floor(
+    distance / (1000 * 60 * 60 * 24)
+  );
+
+  const hours = Math.floor(
+    (distance / (1000 * 60 * 60)) % 24
+  );
+
+  const minutes = Math.floor(
+    (distance / (1000 * 60)) % 60
+  );
+
+  const seconds = Math.floor(
+    (distance / 1000) % 60
+  );
+
+  document.getElementById("days").textContent =
+    String(days).padStart(2,"0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2,"0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2,"0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2,"0");
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+// RSVP EMAIL DEMO
+document.getElementById("rsvpForm").addEventListener("submit",function(e) {
+
+  e.preventDefault();
+
+  const name =
+    document.getElementById("name").value.trim();
+
+  const email =
+    document.getElementById("email").value.trim();
+
+  const attendance =
+    document.getElementById("attendance").value;
+
+  const subject = encodeURIComponent(
+    "Anniversary RSVP - Ayaan & Zara"
+  );
+
+  const body = encodeURIComponent(
+    "Name: " + name +
+    "\nEmail: " + email +
+    "\nAttendance: " + attendance
+  );
+
+  // Replace with the actual host's email address.
+  window.location.href =
+    "mailto:example@email.com?subject=" +
+    subject + "&body=" + body;
+
+});
+
+</script>
+
+</body>
+</html>
